@@ -98,8 +98,8 @@ reused on every retry, so a timeout that hides a successful fill cannot double-b
 confirmation → fill → updated positions.
 
 **A failure I fixed:** naive fixed-size chunking split the pattern-day-trader rule across chunk
-boundaries, so retrieval returned half a rule and the model confidently completed the other half
-wrong. Heading-based chunking with title prefixing fixed it. Before/after shown live — this is
+boundaries, so retrieval could hand the model half a rule. Heading-based chunking with title
+prefixing fixed it. Before/after shown live — this is
 the most valuable 60 seconds of the demo, because the brief explicitly says judges want the
 reasoning more than a clean happy path.
 
